@@ -19,3 +19,15 @@ Portafolio de Big Data, AWS (S3, Glue, Athena), Gobernanza/FinOps y analítica p
 ## Siguientes mejoras (enfoque Gobernanza / FinOps)
 - Sustituir permisos amplios del rol Glue por políticas de mínimo privilegio
 - Estandarizar particionamiento y formato columnar (Parquet) para comparar costes A/B en el TFM
+# Estado del portafolio: Material de clase vs. Práctica propia vs. Pendiente
+
+- **Explicación / material del profesor (Módulo 2):**
+  - Notas de referencia y arquitectura ETL AWS–Snowflake (`modulos/02-snowflake-aws-etl/notas/resumen_snowflake_aws.md`).
+  - Lineamientos de diseño de clase (no confundir con ejecución propia).
+- **Práctica ejecutada por mí (Módulo 1 y repaso en Módulo 2):**
+  - Separación de buckets en AWS (`eu-north-1`), particionado en Parquet, base `kaggle` y crawler `kaggle-pro`.
+  - Validaciones SQL, auditoría de calidad de datos y KPIs resumidos (`data/kpis_resumen.json`).
+  - Panel en GitHub Pages (`docs/index.html`).
+- **Pendiente / Roadmap:**
+  - Tarea asignada del Módulo 2 (aún no realizada).
+  - Endurecimiento IAM de mínimo privilegio, revisión de filtros en notificaciones S3 y comparativa real de escaneo CSV vs. Parquet para el TFM.
