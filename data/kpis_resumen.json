@@ -1,0 +1,23 @@
+﻿{
+  "modulo": "Modulo 2 - Bases de datos de nueva generacion",
+  "bucket_s3": "practicas-sql-modulo2",
+  "region_aws": "eu-north-1",
+  "limitacion_temporal": "Sin columna de fecha/timestamp original en cities; ingesta_data refleja fecha de carga.",
+  "cities": {
+    "total_registros": 148061,
+    "id_duplicados": 0,
+    "coordenadas_incompletas": 175,
+    "coordenadas_fuera_de_rango": 0,
+    "top_paises_documentados": {
+      "United States": 19814,
+      "Italy": 9948,
+      "Mexico": 9145,
+      "France": 8894,
+      "Spain": 6689
+    }
+  },
+  "joins_cities_countries": {
+    "coincidencias_inner_join": 146133,
+    "sin_correspondencia": 1928
+  }
+}
